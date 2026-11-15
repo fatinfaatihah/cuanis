@@ -22,6 +22,15 @@
         </div>
 
         <div class="full">
+          <label class="label" for="username">Username</label>
+          <input class="input" id="username" type="text"
+                 wire:model="username" required>
+          @error('username')
+            <p role="alert" style="color:var(--danger);font-size:13px;margin:6px 0 0">{{ $message }}</p>
+          @enderror
+        </div>
+
+        <div class="full">
           <label class="label" for="email">Email</label>
           <input class="input" id="email" type="email"
                  wire:model="email" required>
